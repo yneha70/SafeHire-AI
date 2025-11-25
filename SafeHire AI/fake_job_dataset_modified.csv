@@ -1,0 +1,49 @@
+Job Title,Company,location,Job Description,Salary Range,Employment Type,Required Experience,Skills,Posted Date,is_fake,fraudulent
+Software Engineer,ABC Corp,New York,Develop software applications.,60000-80000,Full-time,2 years,Python;Java;SQL,01-08-2023,0,0
+Data Scientist,XYZ Ltd,San Francisco,Analyze data and build predictive models.,70000-90000,Full-time,3 years,Python;R;Machine Learning,02-08-2023,0,1
+Web Developer,FakeTech,Remote,Design and maintain websites.,45000-60000,Part-time,1 year,HTML;CSS;JavaScript,03-08-2023,1,1
+Project Manager,Real Projects,Chicago,Manage project timelines and teams.,90000-110000,Full-time,5 years,Agile;Scrum;Project Management,04-08-2023,0,0
+Graphic Designer,DesignPro,Los Angeles,Create visual content.,40000-50000,Part-time,1 year,Photoshop;Illustrator,05-08-2023,0,0
+Marketing Manager,FakeMarketing,Remote,Manage marketing campaigns.,70000-85000,Full-time,4 years,SEO;Content Marketing,06-08-2023,1,0
+Sales Representative,TrueSales,Miami,Sell products to customers.,50000-70000,Full-time,2 years,Sales;Communication,07-08-2023,0,0
+Software Engineer,FakeSoftware,Remote,Develop and maintain fake software.,50000-60000,Part-time,1 year,Python;Java,08-08-2023,1,1
+HR Specialist,RealPeople,New York,Manage HR activities.,60000-75000,Full-time,3 years,HR;Recruitment,09-08-2023,0,0
+Business Analyst,TrueAnalytics,Chicago,Analyze business data.,65000-85000,Full-time,4 years,SQL;Data Analysis,10-08-2023,0,1
+Content Writer,FakeContent,Remote,Write and edit fake content.,30000-40000,Part-time,1 year,Writing;SEO,11-08-2023,1,0
+IT Support,TrueTech Support,San Francisco,Provide technical support.,45000-55000,Full-time,2 years,IT Support;Networking,12-08-2023,0,1
+Product Manager,FakeProducts,Remote,Manage fake product development.,80000-95000,Full-time,5 years,Product Management;Agile,13-08-2023,1,1
+Accountant,RealFinance,New York,Manage financial records.,70000-85000,Full-time,3 years,Accounting;Excel,14-08-2023,0,0
+Social Media Manager,FakeSocial,Remote,Manage social media accounts.,45000-60000,Part-time,2 years,Social Media;Marketing,15-08-2023,1,0
+Operations Manager,TrueOperations,Chicago,Oversee operations.,85000-105000,Full-time,5 years,Operations;Management,16-08-2023,0,0
+UX Designer,RealUX,Los Angeles,Design user experiences.,55000-70000,Full-time,3 years,UX Design;Wireframing,17-08-2023,0,0
+Cybersecurity Analyst,FakeSecurity,Remote,Protect fake systems.,60000-80000,Full-time,4 years,Cybersecurity;Networking,18-08-2023,1,0
+Customer Service Representative,TrueService,Miami,Assist customers.,35000-45000,Full-time,2 years,Customer Service;Communication,19-08-2023,0,0
+Machine Learning Engineer,FakeML,Remote,Develop fake ML models.,75000-95000,Full-time,3 years,Python;Machine Learning,20-08-2023,1,0
+Financial Analyst,RealFinance,New York,Analyze financial data.,70000-90000,Full-time,4 years,Finance;Excel,21-08-2023,0,0
+Technical Writer,FakeDocs,Remote,Write technical documentation.,50000-60000,Part-time,2 years,Writing;Technical Documentation,22-08-2023,1,0
+Legal Assistant,TrueLaw,San Francisco,Assist with legal tasks.,45000-60000,Full-time,2 years,Legal Research;Writing,23-08-2023,0,0
+Data Analyst,FakeData,Remote,Analyze fake data.,60000-70000,Full-time,3 years,SQL;Data Analysis,24-08-2023,1,0
+Marketing Coordinator,RealMarketing,Chicago,Coordinate marketing efforts.,50000-65000,Full-time,2 years,Marketing;Coordination,25-08-2023,0,0
+AI Researcher,FakeAI,Remote,Research fake AI.,90000-110000,Full-time,4 years,AI;Machine Learning,26-08-2023,1,1
+Graphic Designer,TrueDesign,Los Angeles,Create graphic content.,45000-55000,Part-time,1 year,Photoshop;Illustrator,27-08-2023,0,0
+HR Coordinator,FakeHR,Remote,Coordinate fake HR activities.,50000-65000,Full-time,2 years,HR;Coordination,28-08-2023,1,0
+Software Tester,RealTesters,Miami,Test software applications.,60000-75000,Full-time,3 years,Testing;Automation,29-08-2023,0,0
+Project Coordinator,FakeProjects,Remote,Coordinate fake projects.,60000-70000,Full-time,3 years,Project Management;Coordination,30-08-2023,1,0
+UI Designer,TrueUI,Chicago,Design user interfaces.,50000-70000,Full-time,3 years,UI Design;Prototyping,31-08-2023,0,0
+Sales Manager,FakeSales,Remote,Manage fake sales.,70000-90000,Full-time,4 years,Sales;Management,01-09-2023,1,0
+Content Strategist,RealContent,Los Angeles,Develop content strategies.,60000-80000,Full-time,3 years,Content Strategy;SEO,02-09-2023,0,0
+Database Administrator,FakeDB,Remote,Manage fake databases.,70000-90000,Full-time,3 years,SQL;Database Management,03-09-2023,1,1
+Recruiter,TrueHire,New York,Recruit new employees.,60000-75000,Full-time,3 years,Recruitment;HR,04-09-2023,0,1
+Operations Analyst,FakeOps,Remote,Analyze fake operations.,60000-70000,Full-time,3 years,Operations;Data Analysis,05-09-2023,1,1
+Marketing Specialist,RealMarketing,San Francisco,Develop marketing strategies.,55000-70000,Full-time,3 years,Marketing;Strategy,06-09-2023,0,0
+Security Engineer,FakeSecurity,Remote,Design fake security systems.,80000-95000,Full-time,4 years,Security;Networking,07-09-2023,1,0
+Data Engineer,TrueData,New York,Build data pipelines.,75000-90000,Full-time,4 years,Python;SQL;Data Engineering,08-09-2023,0,0
+Product Designer,FakeProducts,Remote,Design fake products.,75000-90000,Full-time,4 years,Product Design;UI/UX,09-09-2023,1,0
+Software Developer,TrueSoftware,Los Angeles,Develop software applications.,65000-85000,Full-time,3 years,Python;Java;C#,10-09-2023,0,0
+Administrative Assistant,FakeAdmin,Remote,Assist fake administration.,40000-50000,Full-time,2 years,Administration;Communication,11-09-2023,1,0
+Business Development Manager,TrueBusiness,Chicago,Develop business strategies.,85000-105000,Full-time,5 years,Business Development;Strategy,12-09-2023,0,0
+Game Developer,FakeGames,Remote,Develop fake games.,65000-80000,Full-time,3 years,C++;Game Development,13-09-2023,1,1
+Digital Marketing Specialist,TrueDigital,San Francisco,Manage digital marketing.,55000-70000,Full-time,3 years,Digital Marketing;SEO,14-09-2023,0,0
+Network Engineer,FakeNetwork,Remote,Design and maintain fake networks.,70000-85000,Full-time,4 years,Networking;Security,15-09-2023,1,0
+Customer Success Manager,TrueSuccess,Miami,Ensure customer satisfaction.,65000-80000,Full-time,3 years,Customer Success;Sales,16-09-2023,0,0
+Systems Analyst,FakeSystems,Remote,Analyze fake systems.,65000-80000,Full-time,3 years,Systems Analysis;IT,17-09-2023,1,0
